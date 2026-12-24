@@ -1,8 +1,9 @@
 # biblemuse.app
 
 The static website for BibleMuse, the umbrella for Nathan McGregor's two Bible
-apps, Selah and Muse. GitHub Pages serves this folder as it is, at the root of
-biblemuse.app: no build step, no JavaScript, one shared `style.css`.
+apps, Selah and Muse. Vercel serves this folder as it is (project
+`biblemuse-site`), at the root of biblemuse.app: no build step, no JavaScript, one
+shared `style.css`. A push to `main` updates the live site.
 
 | Path | Page |
 | --- | --- |
@@ -11,10 +12,11 @@ biblemuse.app: no build step, no JavaScript, one shared `style.css`.
 | `/selah/privacy/` | Selah's privacy policy |
 | `/selah/support/` | Selah's support page |
 | `/selah/delete-account/` | Selah's account deletion page |
-| `/muse/` | Muse's page |
+| `/muse/` | Muse's home page (for Muse's own Google brand check) |
+| `/muse/privacy/` | Muse's privacy policy |
 
-`CNAME` tells GitHub Pages the custom domain; `.nojekyll` tells it to serve the
-files as they are rather than run them through Jekyll.
+`.vercelignore` keeps this file and the two below off the site. `CNAME` and
+`.nojekyll` are only for GitHub Pages, in case the site ever moves there.
 
 ## The Selah pages are mirrors
 
@@ -23,3 +25,8 @@ files as they are rather than run them through Jekyll.
 Selah repo, which (with `PRIVACY.md` for the privacy policy) are the source of
 truth. Only the internal links and the stylesheet differ. When one of those
 pages changes in the Selah repo, copy the new text here in the same change.
+
+One thing in `selah/privacy/` is ahead of the Selah repo: the "If you sign in
+with Google" paragraph (and its mention under "Who else is involved"), added on
+24 December 2026 for Google's brand check. Copy it back to `PRIVACY.md` and
+`docs/privacy.html` there.
