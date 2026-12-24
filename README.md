@@ -15,6 +15,7 @@ redeploy the project in Vercel afterwards.
 | `/selah/delete-account/` | Selah's account deletion page |
 | `/muse/` | Muse's home page (for Muse's own Google brand check) |
 | `/muse/privacy/` | Muse's privacy policy |
+| `/muse/support/` | Muse's support page |
 
 `selah/logo.png` and `muse/logo.png` are each app's own icon at 192 px, the same
 picture given to Google for its sign-in page. Change both together.
@@ -34,3 +35,9 @@ One thing in `selah/privacy/` is ahead of the Selah repo: the "If you sign in
 with Google" paragraph (and its mention under "Who else is involved"), added on
 24 December 2026 for Google's brand check. Copy it back to `PRIVACY.md` and
 `docs/privacy.html` there.
+
+## So are Muse's policy and support pages
+
+`muse/privacy/` and `muse/support/` are copies of `docs/privacy.html` and
+`docs/support.html` in the Bible Study repo, on the same terms. The privacy
+address is built into the app and both are given to Apple, so neither can move.
