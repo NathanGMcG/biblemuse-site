@@ -3,7 +3,8 @@
 The static website for BibleMuse, the umbrella for Nathan McGregor's two Bible
 apps, Selah and Muse. Vercel serves this folder as it is (project
 `biblemuse-site`), at the root of biblemuse.app: no build step, no JavaScript, one
-shared `style.css`. A push to `main` updates the live site.
+shared `style.css`. A push to `main` does **not** update the live site by itself:
+redeploy the project in Vercel afterwards.
 
 | Path | Page |
 | --- | --- |
@@ -14,6 +15,9 @@ shared `style.css`. A push to `main` updates the live site.
 | `/selah/delete-account/` | Selah's account deletion page |
 | `/muse/` | Muse's home page (for Muse's own Google brand check) |
 | `/muse/privacy/` | Muse's privacy policy |
+
+`selah/logo.png` and `muse/logo.png` are each app's own icon at 192 px, the same
+picture given to Google for its sign-in page. Change both together.
 
 `.vercelignore` keeps this file and the two below off the site. `CNAME` and
 `.nojekyll` are only for GitHub Pages, in case the site ever moves there.

@@ -30,6 +30,7 @@ li { margin: .35rem 0 .6rem; }
 .contact p { margin: 0; }
 .site { font-size: .95rem; margin: 0 0 2rem; }
 .site a { text-decoration: none; }
+.logo { display: block; margin: 0 0 1rem; border-radius: 16px; }
 .card {
   display: block;
   margin: 1.25rem 0 0;
