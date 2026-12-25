@@ -17,8 +17,13 @@ redeploy the project in Vercel afterwards.
 | `/muse/privacy/` | Muse's privacy policy |
 | `/muse/support/` | Muse's support page |
 
-`selah/logo.png` and `muse/logo.png` are each app's own icon at 192 px, the same
-picture given to Google for its sign-in page. Change both together.
+`selah/logo.png` and `muse/logo.png` are each app's own icon at 192 px. Muse's is
+also the picture given to Google for its sign-in page, so change both together.
+Selah's sign-in page shows the full word logo instead, white on black.
+
+`contact@biblemuse.app` is the address on every page. It isn't a mailbox: Forward
+Email's free plan sends it on, from two MX records and one encrypted TXT record in
+GoDaddy. Where it goes is hidden on purpose, so don't write that address here.
 
 `.vercelignore` keeps this file and the two below off the site. `CNAME` and
 `.nojekyll` are only for GitHub Pages, in case the site ever moves there.
