@@ -41,6 +41,10 @@ with Google" paragraph (and its mention under "Who else is involved"), added on
 24 December 2026 for Google's brand check. Copy it back to `PRIVACY.md` and
 `docs/privacy.html` there.
 
+The contact address is ahead too, for both apps: these pages say
+`contact@biblemuse.app` since 26 December 2026, and the app repos still have the
+old one. Keep the new one here when you copy a page across.
+
 ## So are Muse's policy and support pages
 
 `muse/privacy/` and `muse/support/` are copies of `docs/privacy.html` and
